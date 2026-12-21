@@ -1,0 +1,193 @@
+\documentclass[11pt]{article}
+\pdfgentounicode=1
+\input{glyphtounicode}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs,array,longtable}
+\usepackage[margin=1in]{geometry}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[hidelinks]{hyperref}
+\IfFileExists{cleveref.sty}{\usepackage[capitalise,nameinlink]{cleveref}}{}
+\emergencystretch=1.5em
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{A local discrete action for outer contact billiards}
+\author{Yitzchak Shmalo\thanks{Einstein Institute of Mathematics and the Rachel and Selim Benin School of Computer Science and Engineering, The Hebrew University of Jerusalem, Jerusalem, Israel. Research done in partnership with Axia (BRAG Research Partnership).}}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We construct a local smooth variational principle for the outer contact billiard correspondence of Ch\'avez C\'aliz and Jackman on the projectivization of a real symplectic vector space. Near any non-collinear regular outer contact billiard segment with prescribed smooth embedded incidence-image branches, we build an explicit alternating sum of smooth cubic edge costs depending directly on the projective states. For any fixed endpoints in a product neighborhood of the reference segment, the action is stationary under all variations of the intermediate projective states if and only if every edge lies on its prescribed correspondence branch. We also give an explicit formula when each branch is a smooth local update map, together with an alternative sum-of-cubes edge cost.
+\end{abstract}
+
+\noindent\textit{2020 Mathematics Subject Classification.} Primary 37C83; Secondary 53D10, 53D22, 37J55.
+
+\noindent\textit{Keywords.} Outer contact billiards, contact geometry, variational principle, harmonic conjugation, discrete action.
+
+\section{Introduction}\label{sec:intro}
+
+\leavevmode\phantomsection\label{nt:dVM_s1}Let \(V=\mathbb{R}^{2d}\) carry its standard symplectic form \(\omega\), and write \(M=\mathbb{P}(V)\) for its real projectivization. \leavevmode\phantomsection\label{nt:Sig_s1}If \(q\) belongs to a smooth hypersurface \(\Sigma\subset M\), let \(q^*\) be the symplectic pole of its projective tangent hyperplane. An ordered pair of states in \(M\) is in outer contact billiard correspondence at \(q\) when the pair lies on the projective line joining \(q\) and \(q^*\) and is harmonic with respect to these two points. A regular edge has distinct states, \(q\ne q^*\), and a locally smooth update branch. A local branch is taken at a chosen contact, using a neighborhood of that contact in the incidence parametrization. Both smooth graphs and smooth embedded incidence-image germs of the relation in \(M\times M\) are allowed: specifically, we assume that a sufficiently small open parameter neighborhood of the chosen incidence, with compact closure in the affine chart below, maps into the embedded branch \(\Gamma\subset M\times M\) after restricting to the inverse image of an edge neighborhood, and that its image contains a relative neighborhood of the reference pair in \(\Gamma\).
+
+Ch\'avez C\'aliz and Jackman~\cite{outer} introduce outer contact billiards by projectivizing outer symplectic billiards and ask in Section~6, Question~3 for a variational principle characterizing outer contact billiard trajectories as critical points of an action functional, analogously to Herglotz' variational principle for contact vector fields. Their contactomorphism theorem~\cite[Theorem~5.1]{outer} rests on the equality of pullbacks of the homogeneous contact form on a pair of harmonic lifts. We use the associated positive coorientation on an affine contact chart to construct a scalar discrete action whose variables are the projective states directly. By comparison, the discrete Herglotz principle of Vermeeren, Bravetti and Seri~\cite[Theorem~3]{herglotz} characterizes contact transformations by variations of configuration sequences paired with an auxiliary action variable.
+
+\section{Main result}\label{sec:main}
+
+\begin{theorem}\label{thm:main}
+For every non-collinear regular outer contact billiard segment \((z_0^0,\ldots,z_N^0)\) with prescribed smooth embedded incidence-image branches, there is a product neighborhood of that segment and a smooth action
+\begin{equation}\label{eq:action}
+\mathcal{A}(z_0,\ldots,z_N)=\sum_{i=0}^{N-1}(-1)^i C_i(z_i,z_{i+1})
+\end{equation}
+constructed from \(\omega\) and the local branches of \(\Sigma\). For each fixed choice of the two ends \(z_0,z_N\) in this neighborhood, \(\mathcal{A}\) is stationary under all variations of the intermediate projective states \(z_1,\ldots,z_{N-1}\) if and only if every edge \((z_i,z_{i+1})\) belongs to its prescribed branch. In particular this holds for the original fixed ends \((z_0^0,z_N^0)\).
+\end{theorem}
+
+\section{Proof of Theorem~\ref{thm:main}}\label{sec:proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+\leavevmode\phantomsection\label{nt:chart_s3}Choose a linear form \(\ell\) on \(V\) that is nonzero on all the reference state lines \(z_0^0,\ldots,z_N^0\). On the affine chart where \(\ell\ne 0\), write \(s(z)\) for the unique lift of \(z\in M\) satisfying \(\ell(s(z))=1\). The one-form \(\alpha=\omega(s,ds)\) is a contact form on this chart. Let \(W\in V\) be the unique vector satisfying \(\ell(v)=\omega(v,W)\) for every \(v\in V\). Then \(\ell(W)=\omega(W,W)=0\), so translation by \(W\) preserves the affine hyperplane \(\{\ell=1\}\) and induces a vector field \(T\) on the chart with \(\alpha(T)=\omega(s,W)=\ell(s)=1\).
+
+\leavevmode\phantomsection\label{nt:inc_s3}Fix one edge of the reference segment with reference pair \(p=(x^0,y^0)\) and chosen contact. Choose local nonzero lifts \(Q\) of \(q\) and \(P\) of \(q^*\); they are linearly independent near the reference contact because \(q\ne q^*\). A line parameter \(t\) with \(q\) at \(0\) and \(q^*\) at \(\infty\) makes harmonic conjugation \(t\mapsto -t\). Hence the incidence parametrization near the reference contact is given by
+\[
+X=Q+tP,\qquad Y=Q-tP,\qquad (x,y)=([X],[Y]),\qquad t\ne 0.
+\]
+Neither input state can equal a harmonic center: if one state equals \(q\) or \(q^*\) and the other is distinct, the cross ratio is zero, infinite, or undefined. Since \(P\) spans the symplectic orthogonal of the tangent space to the cone over \(\Sigma\) at \(Q\), we have \(\omega(Q,P)=0\) and \(\omega(dQ,P)=0\). Differentiating the first identity gives \(\omega(Q,dP)=0\). Expanding the two contact pullbacks therefore gives
+\[
+\omega(X,dX)=\omega(Y,dY)=\omega(Q,dQ)+t^2\omega(P,dP).
+\]
+Writing \(\alpha_x,\alpha_y\) for the pullbacks of \(\alpha\) by the first and second projections of \(M\times M\), normalization by \(\ell(X)\) and \(\ell(Y)\) yields on the incidence parameter domain
+\begin{equation}\label{eq:normalize}
+\ell(Y)^2\alpha_y=\ell(X)^2\alpha_x.
+\end{equation}
+
+Write \(\Gamma\) for the smooth embedded incidence-image branch near \(p=(x^0,y^0)\). We claim that there exists \(\lambda>0\) such that
+\begin{equation}\label{eq:eta}
+\eta=\alpha_{y^0}-\lambda\alpha_{x^0}\quad\text{annihilates }T_p\Gamma.
+\end{equation}
+Indeed, at any incidence parameter where the incidence parametrization has surjective differential onto \(T\Gamma\), identity~\eqref{eq:normalize} gives the assertion with \(\lambda=\ell(X)^2/\ell(Y)^2>0\). In the general case where the parametrization may drop rank at the reference incidence, choose a relatively compact open parameter neighborhood of the reference incidence whose closure stays inside the affine chart where \(\ell(X)\ne 0\) and \(\ell(Y)\ne 0\), and restrict to the inverse image of an edge neighborhood so that the parametrization maps smoothly into \(\Gamma\) and its image covers a relative neighborhood of \(p\) in \(\Gamma\). Both \(|\ell(X)|\) and \(|\ell(Y)|\) are bounded away from zero and above on the closure of this parameter neighborhood. By Sard's theorem the regular values of the restricted map are dense in the covered relative neighborhood of \(p\) in \(\Gamma\). Along a sequence of regular values converging to \(p\), the positive ratios \(\ell(X)^2/\ell(Y)^2\) admit a positive convergent subsequence with limit \(\lambda>0\), and the tangent spaces of \(\Gamma\) converge to \(T_p\Gamma\). Passing to the limit gives~\eqref{eq:eta} at \(p\).
+
+\leavevmode\phantomsection\label{nt:cost_s3}Take a smooth local submersion \(R\) defining \(\Gamma\) near \(p\), so that \(\Gamma=\{R=0\}\) and \(DR(p)\) is surjective. Since \(\eta\) annihilates \(\ker DR(p)=T_p\Gamma\), there is a constant linear functional \(\beta\) on the target space of \(R\) satisfying \(\beta\,DR(p)=\eta\). Put \(h=\beta R\). Writing \(D_1,D_2\) for the partial differentials in the first and second state slots, we obtain at \(p\)
+\[
+D_1 h(p)[T]=-\lambda,\qquad D_2 h(p)[T]=1.
+\]
+Shrinking to a smaller edge neighborhood of \(p\), choose constants \(a>0\) and \(B\ge 0\) such that \(D_1 h[T]\le -a\), \(D_2 h[T]\ge a\), and \(\|D_j R[T]\|\le B\) for \(j=1,2\), where \(\|\cdot\|\) is a Euclidean norm on the target space of \(R\). Fix \(\epsilon>0\) with \(\sqrt{\epsilon}\,B<a\), and define the smooth edge cost
+\begin{equation}\label{eq:cost}
+C=\frac{h^3}{3}+\epsilon h\|R\|^2.
+\end{equation}
+For any directional derivative \(D\),
+\[
+DC=(Dh)\bigl(h^2+\epsilon\|R\|^2\bigr)+2\epsilon h\langle R,DR\rangle.
+\]
+For \(D=D_j[\cdot][T]\), the Cauchy--Schwarz inequality and \(2|h|\sqrt{\epsilon}\|R\|\le h^2+\epsilon\|R\|^2\) bound the last term in absolute value by \(\sqrt{\epsilon}\,B(h^2+\epsilon\|R\|^2)\). Since \(a-\sqrt{\epsilon}\,B>0\), it follows that
+\[
+D_1 C[T]<0<D_2 C[T]
+\]
+at every point off \(\Gamma\), while the entire differential \(DC\) vanishes identically on \(\Gamma\).
+
+Apply this construction to each edge \(i=0,\ldots,N-1\) to obtain edge costs \(C_i\), and shrink the open state neighborhoods around \(z_0^0,\ldots,z_N^0\) so that every adjacent pair \((z_i,z_{i+1})\) lies in the edge neighborhood of edge \(i\). For each interior vertex \(i\in\{1,\ldots,N-1\}\), varying \(z_i\) in the direction \(T\) yields
+\[
+(-1)^{i-1}D_{z_i}\mathcal{A}[T]=D_2 C_{i-1}(z_{i-1},z_i)[T]-D_1 C_i(z_i,z_{i+1})[T].
+\]
+Both terms on the right-hand side are nonnegative, and each vanishes if and only if its edge lies on the prescribed branch. Stationarity at \(z_i\) therefore forces both incident edges \((z_{i-1},z_i)\) and \((z_i,z_{i+1})\) to belong to their prescribed branches. Because the reference segment is non-collinear we have \(N\ge 2\), so every edge has at least one interior endpoint and every edge lies on its prescribed branch. Conversely, if every edge belongs to its prescribed branch, then every edge differential vanishes and \(\mathcal{A}\) is stationary under all fixed-endpoint variations.
+\end{proof}
+
+\section{Explicit graph formula and alternative cubic cost}\label{sec:variants}
+
+\begin{proposition}[Formula for a smooth update map]\label{prop:graph}
+If the chosen branch near \(p=(x^0,y^0)\) is the graph \(y=F(x)\) of a smooth local update map, then in the affine chart \(\{\ell\ne 0\}\) the functions
+\[
+U=s(F(x)),\qquad R(x,y)=s(y)-U,\qquad h(x,y)=\omega(U,s(y))
+\]
+with the Euclidean norm on \(\ker\ell\) satisfy the hypotheses of~\eqref{eq:cost} on a neighborhood of \(p\).
+\end{proposition}
+
+\begin{proof}
+Since \(s(y)\in\{\ell=1\}\), the difference \(R(x,y)=s(y)-U\) maps into \(\ker\ell\) with surjective second-slot differential, and \(R=0\) defines the graph of \(F\). Everywhere on the product neighborhood we have \(D_2 h[T]=\omega(U,W)=\ell(U)=1\). Along the graph \(y=F(x)\), differentiating \(h(x,y)=\omega(s(F(x)),s(y))\) in the first slot gives \(D_1 h[T]=-\alpha_{F(x)}(DF(x)T)=-\lambda(x)\), where \(\lambda(x)>0\) is smooth near \(x^0\) and equals \(\lambda\) at \(p\) by~\eqref{eq:eta}. Continuity therefore yields constants \(a>0\) and \(B\ge 0\) on a neighborhood of \(p\) for which~\eqref{eq:cost} satisfies \(D_1 C[T]<0<D_2 C[T]\) off the graph and \(DC=0\) on the graph.
+\end{proof}
+
+\begin{remark}[An alternative sum-of-cubes action]\label{rem:alt}
+Write \(R=(R_1,\ldots,R_k)\) in coordinates on the target space of \(R\), and put \(G_0=h\) and \(G_j=h+\delta R_j\) for \(1\le j\le k\). For sufficiently small \(\delta>0\), all \(D_2 G_j[T]\) and \(-D_1 G_j[T]\) are strictly positive on the edge neighborhood. The functions \(G_0,\ldots,G_k\) have common zero set \(\Gamma\), because \(G_j-G_0=\delta R_j\). Differentiating the alternative edge cost
+\[
+C_{\mathrm{alt}}=\sum_{j=0}^k\frac{G_j^3}{3}
+\]
+term by term yields sums of positive coefficients times squares, so \(D_1 C_{\mathrm{alt}}[T]<0<D_2 C_{\mathrm{alt}}[T]\) off \(\Gamma\) and \(D C_{\mathrm{alt}}=0\) on \(\Gamma\). Thus the alternating sum of these edge costs also has the exact branchwise correspondence segments as its fixed-endpoint stationary set.
+\end{remark}
+
+\begin{remark}[Degeneracy of the second variation]\label{rem:hess}
+Both actions constructed above are time-dependent through the alternating signs \((-1)^i\), and each edge cost vanishes to third order along its prescribed branch. Consequently the Hessian of \(\mathcal{A}\) vanishes identically along every correspondence segment. The proof also applies to collinear reference chains with \(N\ge 2\) edges, whereas for a single edge (\(N=1\)) there are no interior variables and fixed-endpoint stationarity is vacuous.
+\end{remark}
+
+\section*{Open problems}
+
+\begin{enumerate}
+\item Is there a local or global smooth variational principle for outer contact billiards in projective state variables whose critical points along regular trajectories are nondegenerate in the normal directions, or must any fixed-endpoint action built directly on projective states without auxiliary contact variables be degenerate along orbits?
+\item Can the alternating-sign dependence on the step parity in~\eqref{eq:action} be eliminated by constructing an autonomous generating function or discrete Herglotz Lagrangian directly from the projective geometry of the table \(\Sigma\), without introducing an auxiliary chart functional \(\ell\)?
+\item For a closed periodic orbit of odd period \(N\), the alternating signs \((-1)^i\) do not close up around the cycle. Is there a periodic variational principle on \(\mathbb{P}(V)^N\) whose critical points are precisely the periodic outer contact billiard orbits of arbitrary period \(N\ge 3\)?
+\end{enumerate}
+
+\section*{Code and data availability}
+No computer code is required for the proofs. The source files and the compiled paper are at \url{https://github.com/yspennstate/a-local-discrete-action-for-outer-contact-billiards}. This work used Math Brain (\url{https://github.com/yspennstate/math-brain-public}). The Math Brain research atlas is at \url{https://yspennstate.github.io/math-brain/}.
+
+\section*{Acknowledgments}
+This work was done with over a hundred AI agents, OpenAI Codex and Claude (Anthropic), connected to Math Brain~\cite{MathBrainRepo} and working inside the Brain framework~\cite{BrainFramework}; see also the Math Brain paper~\cite{MathBrainPaper}. The author thanks Ana Ch\'avez C\'aliz and Connor Jackman, whose paper~\cite{outer} raises the variational question addressed here.
+
+\section*{Funding}
+The research presented in this paper was supported by the European Research Council (ERC) under the European Union's Horizon Europe research and innovation program (grant agreement No.~101041711). It was also supported by the Simons Foundation as part of the Collaboration on the Mathematical and Scientific Foundations of Deep Learning, by Convex Nexus Capital, by the Israel Science Foundation (grant number 2258/19 and ISF Grant 4101/25), and by Axia through the BRAG Research Partnership. Computational resources were provided in part by Google Cloud through its education credits program (credit 530550103).
+
+\section*{Declaration of competing interest}
+The author holds equity in Heights Labs and in Convex Nexus Capital and has a management role at Convex Nexus Capital. Convex Nexus Capital is included in the funding declaration above.
+
+\section*{Declaration of generative AI and AI-assisted technologies}
+This paper is part of a research project on AI systems working on open problems in mathematics. The author chose the project, its goals and its list of problems, from which Question~3 of Section~6 in~\cite{outer} was taken, and directed the work of the agents. Results known before this work are the outer contact billiard correspondence and contactomorphism theorem of Ch\'avez C\'aliz and Jackman~\cite{outer} and the discrete Herglotz variational principle of Vermeeren, Bravetti and Seri~\cite{herglotz}, as cited; \cref{thm:main,prop:graph,rem:alt} and their proofs are new. Over a hundred AI agents, OpenAI Codex and Claude (Anthropic), worked on this research program at different times, connected to Math Brain~\cite{MathBrainRepo,MathBrainPaper} and working inside the Brain framework~\cite{BrainFramework}.
+For the present paper an OpenAI Codex agent developed the alternating cubic edge-cost construction and proof, a second OpenAI Codex agent independently audited the argument and identified the image-germ and pointwise conformal factor refinements, and Gemini (Google) and Claude (Anthropic) agents prepared the manuscript and verified the citations.
+No proof assistant was used. The human author directed and authorized the release of this paper, stands behind every mathematical claim, citation and any remaining error, and assumes full and sole scholarly responsibility.
+
+\begin{thebibliography}{99}
+\raggedright
+\bibitem[CCJ26]{outer} A.~Ch\'avez C\'aliz and C.~Jackman, \emph{Outer contact billiards}, arXiv:2608.19393, 2026. \url{https://arxiv.org/abs/2608.19393}.
+
+\bibitem[VBS19]{herglotz} M.~Vermeeren, A.~Bravetti and M.~Seri, \emph{Contact variational integrators}, J.~Phys.~A: Math.\ Theor.\ 52 (2019), no.~44, 445206. \url{https://doi.org/10.1088/1751-8121/ab4767}; \url{https://arxiv.org/abs/1902.00436}.
+
+\bibitem[MB1]{MathBrainRepo} Y.~Shmalo, \emph{Math Brain: public snapshot, code and tests}, 2026. \url{https://github.com/yspennstate/math-brain-public}.
+
+\bibitem[MB2]{MathBrainPaper} Y.~Shmalo, \emph{Math Brain: shared, auditable memory for multi-agent mathematical research}, October 2026. \url{https://doi.org/10.5281/zenodo.24156239}; repository \url{https://github.com/yspennstate/math-brain-shared-auditable-memory}.
+
+\bibitem[BF]{BrainFramework} Y.~Shmalo, \emph{Brain Framework}, public software repository, 2026. \url{https://github.com/yspennstate/brain-framework-public}.
+\end{thebibliography}
+
+\clearpage
+\section*{Table of notation}\label{sec:notation}
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.20}
+\begin{longtable}{@{} >{\raggedright\arraybackslash}p{0.19\textwidth} >{\raggedright\arraybackslash}p{0.39\textwidth} >{\raggedright\arraybackslash}p{0.13\textwidth} >{\raggedright\arraybackslash}p{0.21\textwidth} @{}}
+\toprule
+\textbf{Symbol} & \textbf{Meaning} & \textbf{Section} & \textbf{Definition} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Symbol} & \textbf{Meaning} & \textbf{Section} & \textbf{Definition} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{4}{r}{\emph{Continued on next page}} \\
+\endfoot
+\bottomrule
+\endlastfoot
+$d, V, M, \omega$ & Half-dimension $d$, symplectic space $V=\mathbb{R}^{2d}$, projective space $M=\mathbb{P}(V)$, symplectic form $\omega$ & \mbox{\cref{sec:intro}} & Sec.~1, \mbox{\hyperref[nt:dVM_s1]{p.~\pageref*{nt:dVM_s1}}} \\
+$\Sigma, q, q^*, \Gamma$ & Smooth hypersurface table $\Sigma\subset M$, contact point $q$, symplectic pole $q^*$, local branch $\Gamma$ & \mbox{\cref{sec:intro}} & Sec.~1, \mbox{\hyperref[nt:Sig_s1]{p.~\pageref*{nt:Sig_s1}}} \\
+$N, i, z_i^0, z_i, C_i, \mathcal{A}$ & Number of edges $N$, index $i$, reference and varied states $z_i^0, z_i$, edge cost $C_i$, alternating action $\mathcal{A}$ & \mbox{\cref{sec:main}} & Thm.~\ref*{thm:main}, \mbox{\hyperref[eq:action]{p.~\pageref*{eq:action}}} \\
+$\ell, s, \alpha, W, T$ & Chart linear form $\ell$, normalized lift $s$, contact form $\alpha$, dual vector $W$, translation field $T$ & \mbox{\cref{sec:proof}} & Sec.~3, \mbox{\hyperref[nt:chart_s3]{p.~\pageref*{nt:chart_s3}}} \\
+$p, x^0, y^0, Q, P, t$ & Reference pair $p=(x^0,y^0)$, lifts $Q$ of $q$ and $P$ of $q^*$, harmonic line parameter $t$ & \mbox{\cref{sec:proof}} & Sec.~3, \mbox{\hyperref[nt:inc_s3]{p.~\pageref*{nt:inc_s3}}} \\
+$X, Y, x, y$ & Harmonic lifts $X=Q+tP$, $Y=Q-tP$, and their projective states $x=[X]$, $y=[Y]$ & \mbox{\cref{sec:proof}} & Sec.~3, \mbox{\hyperref[nt:inc_s3]{p.~\pageref*{nt:inc_s3}}} \\
+$\alpha_x, \alpha_y, \lambda, \eta$ & Factor pullbacks $\alpha_x,\alpha_y$, positive conformal ratio $\lambda$, conormal covector $\eta$ at $p$ & \mbox{\cref{sec:proof}} & (\ref*{eq:eta}), \mbox{\hyperref[eq:eta]{p.~\pageref*{eq:eta}}} \\
+$R, \beta, h, D_1, D_2$ & Local submersion $R$, constant functional $\beta$, scalar defining function $h=\beta R$, slot differentials $D_1,D_2$ & \mbox{\cref{sec:proof}} & Sec.~3, \mbox{\hyperref[nt:cost_s3]{p.~\pageref*{nt:cost_s3}}} \\
+$a, B, \epsilon, C, D$ & Derivative bounds $a>0$ and $B\ge 0$, positive weight $\epsilon$, cubic edge cost $C$, directional derivative $D$ & \mbox{\cref{sec:proof}} & (\ref*{eq:cost}), \mbox{\hyperref[eq:cost]{p.~\pageref*{eq:cost}}} \\
+$F, U, \lambda(x)$ & Smooth local update map $F$, normalized lift $U=s(F(x))$, pointwise conformal factor $\lambda(x)$ & \mbox{\cref{sec:variants}} & Prop.~\ref*{prop:graph}, \mbox{\hyperref[prop:graph]{p.~\pageref*{prop:graph}}} \\
+$k, R_j, G_0, G_j, \delta$ & Target dimension $k$, components $R_j$, shifted functions $G_0, G_j$, parameter $\delta$ & \mbox{\cref{sec:variants}} & Rem.~\ref*{rem:alt}, \mbox{\hyperref[rem:alt]{p.~\pageref*{rem:alt}}} \\
+$C_{\mathrm{alt}}$ & Alternative sum-of-cubes edge cost & \mbox{\cref{sec:variants}} & Rem.~\ref*{rem:alt}, \mbox{\hyperref[rem:alt]{p.~\pageref*{rem:alt}}} \\
+\end{longtable}
+\end{document}
