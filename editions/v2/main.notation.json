@@ -1,0 +1,159 @@
+{
+  "labels": {
+    "eq:action": [
+      "1",
+      "2",
+      "equation.1"
+    ],
+    "eq:cost": [
+      "4",
+      "3",
+      "equation.4"
+    ],
+    "eq:eta": [
+      "3",
+      "3",
+      "equation.3"
+    ],
+    "nt:Sig_s1": [
+      "1",
+      "1",
+      "section*.2"
+    ],
+    "nt:chart_s3": [
+      "3",
+      "2",
+      "section*.3"
+    ],
+    "nt:cost_s3": [
+      "3",
+      "3",
+      "section*.5"
+    ],
+    "nt:dVM_s1": [
+      "1",
+      "1",
+      "section*.1"
+    ],
+    "nt:inc_s3": [
+      "3",
+      "3",
+      "section*.4"
+    ],
+    "nt:uns_s4": [
+      "5",
+      "5",
+      "section*.6"
+    ],
+    "prop:graph": [
+      "2",
+      "4",
+      "theorem.2"
+    ],
+    "rem:alt": [
+      "3",
+      "4",
+      "theorem.3"
+    ],
+    "sec:intro": [
+      "1",
+      "1",
+      "section.1"
+    ],
+    "sec:main": [
+      "2",
+      "2",
+      "section.2"
+    ],
+    "sec:proof": [
+      "3",
+      "2",
+      "section.3"
+    ],
+    "sec:variants": [
+      "4",
+      "4",
+      "section.4"
+    ]
+  },
+  "pdf": "ce463d6a59ca24fd24aaa08e4d99b19e65e85d316a4c4c2c2d96b615a45d9227",
+  "review": {
+    "items": {
+      "70:D_j": {
+        "reason": "Listed in Table of Notation row 8 covering this symbol and its variants.",
+        "row": 8
+      },
+      "70:T_p": {
+        "reason": "Standard mathematical notation, dummy index, or short-lived local variable within one proof.",
+        "row": 0
+      },
+      "70:\\mathbbP": {
+        "reason": "Standard mathematical notation, dummy index, or short-lived local variable within one proof.",
+        "row": 0
+      },
+      "70:\\mathbbR^{2d}": {
+        "reason": "Standard mathematical notation, dummy index, or short-lived local variable within one proof.",
+        "row": 0
+      },
+      "70:h^2": {
+        "reason": "Standard mathematical notation, dummy index, or short-lived local variable within one proof.",
+        "row": 0
+      },
+      "70:j": {
+        "reason": "Standard mathematical notation, dummy index, or short-lived local variable within one proof.",
+        "row": 0
+      },
+      "70:target-row-10@prop:graph": {
+        "reason": "Definition anchor for Table of Notation row 10 points to the exact introducing passage.",
+        "row": 10
+      },
+      "70:target-row-3@eq:action": {
+        "reason": "Definition anchor for Table of Notation row 3 points to the exact introducing passage.",
+        "row": 3
+      },
+      "70:target-row-7@eq:eta": {
+        "reason": "Definition anchor for Table of Notation row 7 points to the exact introducing passage.",
+        "row": 7
+      },
+      "70:target-row-9@eq:cost": {
+        "reason": "Definition anchor for Table of Notation row 9 points to the exact introducing passage.",
+        "row": 9
+      },
+      "70:v": {
+        "reason": "Standard mathematical notation, dummy index, or short-lived local variable within one proof.",
+        "row": 0
+      },
+      "70:z": {
+        "reason": "Standard mathematical notation, dummy index, or short-lived local variable within one proof.",
+        "row": 0
+      },
+      "70:z_0": {
+        "reason": "Listed in Table of Notation row 3 covering this symbol and its variants.",
+        "row": 3
+      },
+      "70:z_0^0": {
+        "reason": "Listed in Table of Notation row 3 covering this symbol and its variants.",
+        "row": 3
+      },
+      "70:z_N": {
+        "reason": "Listed in Table of Notation row 3 covering this symbol and its variants.",
+        "row": 3
+      },
+      "70:z_N^0": {
+        "reason": "Listed in Table of Notation row 3 covering this symbol and its variants.",
+        "row": 3
+      },
+      "70:z_{i+1}": {
+        "reason": "Listed in Table of Notation row 3 covering this symbol and its variants.",
+        "row": 3
+      },
+      "70:z_{i-1}": {
+        "reason": "Listed in Table of Notation row 3 covering this symbol and its variants.",
+        "row": 3
+      }
+    },
+    "source": "d1428e83d717bde541f4648eb67c859e8369e68f8c24c9dcd7e4848509985a42"
+  },
+  "source": "d1428e83d717bde541f4648eb67c859e8369e68f8c24c9dcd7e4848509985a42",
+  "version": "1.0"
+}
