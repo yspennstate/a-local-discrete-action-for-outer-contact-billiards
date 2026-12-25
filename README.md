@@ -1,5 +1,7 @@
 # A local discrete action for outer contact billiards
 
+Zenodo: [doi:10.5281/zenodo.25545134](https://doi.org/10.5281/zenodo.25545134) (all versions).
+
 Yitzchak Shmalo, Einstein Institute of Mathematics and the Rachel and Selim Benin School of Computer Science and Engineering, The Hebrew University of Jerusalem.
 
 Paper: [editions/v2/main.pdf](editions/v2/main.pdf) (source: [editions/v2/main.tex](editions/v2/main.tex)), edition of 22 December 2026
